@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Imagina Productora · Live Experiences</title>
+  <meta name="description" content="Shows temáticos, hora loca y coreografías con personajes en vestuario de producción. San Borja, Lima.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/img/escena-carnaval.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a class="nav__logo" href="#inicio" aria-label="Imagina Productora, inicio">
+      <img src="assets/img/logo-imagina.png" alt="Imagina" width="571" height="184">
+    </a>
+    <ul class="nav__links">
+      <li><a href="#tematicas">Temáticas</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul>
+    <div class="nav__actions">
+      <a class="btn btn--sm" href="https://wa.me/51924425793?text=Hola%2C%20quiero%20cotizar%20un%20evento" target="_blank" rel="noopener">Cotizar</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Principal" hidden>
+    <ul>
+      <li><a href="#tematicas">Temáticas</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul>
+    <p class="menu__foot">San Borja, Lima · @imaginaproductora</p>
+  </nav>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-label="Temáticas destacadas">
+
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__img" src="assets/img/escena-carnaval.jpg" alt="" style="--pos: 50% 40%">
+        <img class="hero__img" src="assets/img/escena-bosque.jpg" alt="" style="--pos: 50% 35%" loading="lazy">
+        <img class="hero__img" src="assets/img/escena-heroes.jpg" alt="" style="--pos: 50% 20%" loading="lazy">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__content">
+
+        <div class="hero__scenes">
+          <!-- Escena 1 -->
+          <article class="scene is-active">
+            <p class="scene__eyebrow" data-anim>Live Experiences · San Borja, Lima</p>
+            <h1 class="scene__title" data-anim>Tu evento,<br><i>convertido en show</i></h1>
+            <p class="scene__text" data-anim>Personajes con vestuario de producción, coreografías y hora loca para que la fiesta no pare.</p>
+            <div class="scene__chips" data-anim>
+              <span>Carnaval</span><span>Hora loca</span><span>Coreografías</span>
+            </div>
+          </article>
+
+          <!-- Escena 2 -->
+          <article class="scene" aria-hidden="true">
+            <p class="scene__eyebrow" data-anim>Bosque encantado</p>
+            <h2 class="scene__title" data-anim>Un bosque mágico<br><i>en medio de tu fiesta</i></h2>
+            <p class="scene__text" data-anim>Los personajes recorren las mesas, juegan con tus invitados y llenan cada foto de magia.</p>
+            <div class="scene__chips" data-anim>
+              <span>XV años</span><span>Bodas</span><span>Show de cena</span>
+            </div>
+          </article>
+
+          <!-- Escena 3 -->
+          <article class="scene" aria-hidden="true">
+            <p class="scene__eyebrow" data-anim>Para todas las edades</p>
+            <h2 class="scene__title" data-anim>Tus héroes llegan<br><i>a la celebración</i></h2>
+            <p class="scene__text" data-anim>Shows para cumpleaños, guarderías y corporativos: animación, juegos y fotos con todos.</p>
+            <div class="scene__chips" data-anim>
+              <span>Cumpleaños</span><span>Corporativos</span><span>Guardería</span>
+            </div>
+          </article>
+        </div>
+
+        <a class="btn hero__cta" href="https://wa.me/51924425793?text=Hola%2C%20quiero%20cotizar%20un%20evento" target="_blank" rel="noopener">
+          Cotizar mi evento
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <p class="hero__hint" aria-hidden="true">Desliza</p>
+    </section>
+
+    <!-- =========================================================
+         ESTRUCTURA DE BLOQUES — vista previa sin imágenes.
+         Cada .ph (placeholder) marca dónde irá una foto o video.
+         ========================================================= -->
+
+    <!-- 1 · Servicios -->
+    <section class="block" id="servicios">
+      <header class="block__head" data-reveal>
+        <p class="eyebrow">Lo que hacemos</p>
+        <h2 class="block__title">Cada evento, <i>una experiencia</i></h2>
+        <p class="block__lead">Elegimos contigo el show que mejor encaja con tu celebración.</p>
+      </header>
+      <div class="services">
+        <article class="card" data-reveal><div class="ph ph--4x3">Foto</div><h3>Hora loca</h3><p>Personajes, cotillón y música para encender la pista.</p></article>
+        <article class="card" data-reveal><div class="ph ph--4x3">Foto</div><h3>Temáticas</h3><p>Shows completos con vestuario de producción.</p></article>
+        <article class="card" data-reveal><div class="ph ph--4x3">Foto</div><h3>XV años</h3><p>Entrada, coreografía y show para la quinceañera.</p></article>
+        <article class="card" data-reveal><div class="ph ph--4x3">Foto</div><h3>Bodas</h3><p>Coreografía de novios y animación de la fiesta.</p></article>
+        <article class="card" data-reveal><div class="ph ph--4x3">Foto</div><h3>Corporativos</h3><p>Activaciones y shows para eventos de empresa.</p></article>
+        <article class="card" data-reveal><div class="ph ph--4x3">Foto</div><h3>Show de cena</h3><p>Personajes que recorren las mesas durante la cena.</p></article>
+      </div>
+    </section>
+
+    <!-- 2 · Galería de temáticas (carrusel horizontal) -->
+    <section class="block block--alt" id="tematicas">
+      <header class="block__head" data-reveal>
+        <p class="eyebrow">Galería</p>
+        <h2 class="block__title">Nuestras <i>temáticas</i></h2>
+        <p class="block__lead">Desliza para ver más.</p>
+      </header>
+      <div class="rail" data-reveal>
+        <div class="ph ph--3x4">Carnaval</div>
+        <div class="ph ph--3x4">Bosque encantado</div>
+        <div class="ph ph--3x4">Superhéroes</div>
+        <div class="ph ph--3x4">Temática 4</div>
+        <div class="ph ph--3x4">Temática 5</div>
+        <div class="ph ph--3x4">Temática 6</div>
+      </div>
+    </section>
+
+    <!-- 3 · Cómo trabajamos -->
+    <section class="block" id="proceso">
+      <header class="block__head" data-reveal>
+        <p class="eyebrow">Cómo trabajamos</p>
+        <h2 class="block__title">De la idea <i>al show</i></h2>
+      </header>
+      <ol class="steps">
+        <li data-reveal><span>01</span><h3>Nos escribes</h3><p>Cuéntanos fecha, lugar y tipo de evento.</p></li>
+        <li data-reveal><span>02</span><h3>Elegimos el show</h3><p>Te proponemos temática, personajes y duración.</p></li>
+        <li data-reveal><span>03</span><h3>Coordinamos</h3><p>Confirmamos horarios y detalles con tu organizador.</p></li>
+        <li data-reveal><span>04</span><h3>¡Es la hora!</h3><p>Llegamos, montamos y hacemos que nadie se quede sentado.</p></li>
+      </ol>
+    </section>
+
+    <!-- 4 · Testimonios -->
+    <section class="block block--alt" id="testimonios">
+      <header class="block__head" data-reveal>
+        <p class="eyebrow">Testimonios</p>
+        <h2 class="block__title">Lo que dicen <i>nuestros clientes</i></h2>
+      </header>
+      <div class="quotes">
+        <figure class="quote" data-reveal>
+          <div class="ph ph--16x9">Video testimonio</div>
+          <blockquote>“Aquí va la frase de un cliente real sobre su evento.”</blockquote>
+          <figcaption>Nombre · Tipo de evento</figcaption>
+        </figure>
+        <figure class="quote" data-reveal>
+          <div class="ph ph--16x9">Video testimonio</div>
+          <blockquote>“Aquí va la frase de un cliente real sobre su evento.”</blockquote>
+          <figcaption>Nombre · Tipo de evento</figcaption>
+        </figure>
+        <figure class="quote" data-reveal>
+          <div class="ph ph--16x9">Video testimonio</div>
+          <blockquote>“Aquí va la frase de un cliente real sobre su evento.”</blockquote>
+          <figcaption>Nombre · Tipo de evento</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5 · Preguntas frecuentes -->
+    <section class="block" id="preguntas">
+      <header class="block__head" data-reveal>
+        <p class="eyebrow">Dudas frecuentes</p>
+        <h2 class="block__title">Preguntas <i>frecuentes</i></h2>
+      </header>
+      <div class="faq" data-reveal>
+        <details><summary>¿Con cuánta anticipación debo reservar?</summary><p>Respuesta pendiente del cliente.</p></details>
+        <details><summary>¿Cuánto dura un show?</summary><p>Respuesta pendiente del cliente.</p></details>
+        <details><summary>¿Van a cualquier distrito de Lima?</summary><p>Respuesta pendiente del cliente.</p></details>
+        <details><summary>¿Qué necesitan en el local?</summary><p>Respuesta pendiente del cliente.</p></details>
+        <details><summary>¿Cómo se separa la fecha?</summary><p>Respuesta pendiente del cliente.</p></details>
+      </div>
+    </section>
+
+    <!-- 6 · CTA final -->
+    <section class="cta" data-reveal>
+      <p class="eyebrow">¿Tienes una fecha?</p>
+      <h2 class="cta__title">Hagamos que tu evento<br><i>sea inolvidable</i></h2>
+      <a class="btn" href="https://wa.me/51924425793?text=Hola%2C%20quiero%20cotizar%20un%20evento" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <img src="assets/img/logo-imagina.png" alt="Imagina" width="571" height="184" class="footer__logo">
+    <p>Live Experiences · San Borja, Lima</p>
+    <ul>
+      <li><a href="https://www.instagram.com/imaginaproductora/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://wa.me/51924425793" target="_blank" rel="noopener">WhatsApp</a></li>
+    </ul>
+    <small>Vista previa · estructura de bloques, imágenes pendientes</small>
+  </footer>
+
+  <!-- WhatsApp flotante: aparece al terminar las 3 escenas del hero -->
+  <a class="wa-float" href="https://wa.me/51924425793?text=Hola%2C%20quiero%20cotizar%20un%20evento" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/hero.js"></script>
+</body>
+</html>
